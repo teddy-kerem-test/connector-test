@@ -1,0 +1,9 @@
+{
+  "name": "teddy-connector-test",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Test fixture. Old lodash version on purpose, so that Dependabot opens an alert.",
+  "dependencies": {
+    "lodash": "4.17.15"
+  }
+}
